@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Full Menu | Mansafna منسفنا — Authentic Jordanian Restaurant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface-container-high": "#ffe2d8",
+          "secondary-container": "#ffc641",
+          "on-primary": "#ffffff",
+          "background": "#fff8f6",
+          "surface": "#fff8f6",
+          "primary": "#9b3100",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb59c",
+          "secondary-fixed-dim": "#f6be39",
+          "on-background": "#2a170f",
+          "tertiary": "#8e3d2c",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a",
+          "inverse-on-surface": "#ffede7",
+          "error-container": "#ffdad6",
+          "primary-fixed": "#ffdbcf",
+          "primary-container": "#c1440e",
+          "secondary": "#795900",
+          "surface-bright": "#fff8f6",
+          "tertiary-fixed": "#ffdad3",
+          "on-surface-variant": "#59413a",
+          "surface-container-lowest": "#ffffff",
+          "on-primary-fixed-variant": "#822800",
+          "surface-variant": "#ffdbce",
+          "on-secondary-fixed-variant": "#5c4300",
+          "surface-container-low": "#fff1ec",
+          "on-secondary": "#ffffff",
+          "on-tertiary-container": "#ffefeb",
+          "inverse-surface": "#422b22",
+          "tertiary-fixed-dim": "#ffb4a5",
+          "tertiary-container": "#ad5442",
+          "surface-dim": "#f8d2c4",
+          "on-tertiary-fixed": "#3e0400",
+          "surface-container-highest": "#ffdbce",
+          "on-primary-fixed": "#390c00",
+          "outline-variant": "#e1bfb5",
+          "surface-tint": "#aa3600",
+          "on-surface": "#2a170f",
+          "error": "#ba1a1a",
+          "surface-container": "#ffe9e2",
+          "on-secondary-fixed": "#261a00",
+          "on-tertiary-fixed-variant": "#7b2e1f",
+          "on-primary-container": "#ffeee9",
+          "secondary-fixed": "#ffdfa0",
+          "outline": "#8d7168",
+          "on-secondary-container": "#715300",
+          "primary-fixed-dim": "#ffb59c"
+        },
+        borderRadius: {
+          DEFAULT: "0.125rem",
+          lg: "0.25rem",
+          xl: "0.5rem",
+          "2xl": "0.75rem",
+          "3xl": "1rem",
+          full: "9999px"
+        },
+        fontFamily: {
+          headline: ["Noto Serif", "serif"],
+          body: ["Manrope", "sans-serif"],
+          label: ["Manrope", "sans-serif"]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  * { scroll-behavior: smooth; }
+  body { background-color: #fff8f6; }
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+  .arabesque-pattern {
+    mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><path d='M50 0 L60 40 L100 50 L60 60 L50 100 L40 60 L0 50 L40 40 Z' fill='black'/></svg>");
+    mask-size: 40px;
+    opacity: 0.05;
+  }
+  .menu-item-card {
+    transition: all 0.35s ease;
+  }
+  .menu-item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(155,49,0,0.1);
+  }
+  .section-anchor { scroll-margin-top: 140px; }
+  .sticky-nav-link { transition: all 0.2s ease; }
+  .sticky-nav-link.active, .sticky-nav-link:hover { color: #9b3100; border-bottom: 2px solid #795900; }
+  .badge-national {
+    background: linear-gradient(135deg, #D4A017, #c1440e);
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .price-tag {
+    font-family: "Noto Serif", serif;
+    font-weight: 900;
+    color: #9b3100;
+  }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+
+<!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+<nav class="fixed top-0 w-full z-50 bg-white/92 backdrop-blur-md shadow-sm" id="navbar">
+  <div class="flex justify-between items-center px-6 md:px-10 py-4 max-w-7xl mx-auto">
+    <a href="index.html" class="flex flex-col leading-tight">
+      <span class="text-xl md:text-2xl font-black font-headline text-orange-900 tracking-tight">Mansafna</span>
+      <span class="text-base font-headline text-secondary tracking-wider" dir="rtl">منسفنا</span>
+    </a>
+    <div class="hidden md:flex items-center space-x-8">
+      <a class="font-semibold tracking-wide text-sm text-stone-700 hover:text-orange-800 transition-colors" href="index.html">Home</a>
+      <a class="font-semibold tracking-wide text-sm text-amber-700 border-b-2 border-amber-600 pb-1 transition-colors" href="menu.html">Menu</a>
+      <a class="font-semibold tracking-wide text-sm text-stone-700 hover:text-orange-800 transition-colors" href="index.html#about">About</a>
+      <a class="font-semibold tracking-wide text-sm text-stone-700 hover:text-orange-800 transition-colors" href="index.html#reservations">Reservations</a>
+      <a class="font-semibold tracking-wide text-sm text-stone-700 hover:text-orange-800 transition-colors" href="index.html#contact">Contact</a>
+    </div>
+    <a href="index.html#reservations" class="bg-secondary text-white px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-secondary-container hover:text-on-secondary-container transition-all duration-300 shadow-md">
+      Reserve Now
+    </a>
+  </div>
+</nav>
+
+<main class="pt-20">
+
+<!-- ═══════════════════ MENU HERO ═══════════════════ -->
+<section class="relative h-[520px] flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 bg-primary/25 mix-blend-multiply z-10"></div>
+  <img
+    alt="Jordanian spice market with sumac, za'atar and turmeric"
+    class="absolute inset-0 w-full h-full object-cover"
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnUYF9d2ry1AyqYWaPmUTDOLm6DDYZuo5FojiRDynurGGNOMvfdeiwJEiAwqn7NdZR7BQ1apg8zsElGzYz0tYxJwdYwegltlj9gWSeBE-tYH0HuR_wRE3gF1zsdS2pbEDgTgFevTEcrAsEl6nHJofLhE_S02Z8UmQxeQrtBpso17JdvTOwbynb6ZlDCmS8gViiC1j117LdYPTZAKU9zeBe7eaYRI2MU1Eofbuo-AlqRGRbKigkPS9wGcRWwhXuEF96XYSl4PrgXXE"
+  />
+  <div class="relative z-20 text-center px-4 max-w-3xl">
+    <span class="inline-block bg-secondary text-white px-4 py-1.5 text-xs font-bold tracking-[0.2em] mb-6 rounded-sm uppercase">
+      Traditional Flavors · نكهات أصيلة
+    </span>
+    <h1 class="text-5xl md:text-7xl font-black font-headline text-white mb-6 leading-tight tracking-tight">
+      The Culinary Soul of<br/>
+      <span class="text-secondary-container">Jordan الأردن</span>
+    </h1>
+    <p class="text-white/85 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto">
+      A symphony of spices and heritage — every dish a chapter in Jordan's rich culinary story.
+    </p>
+  </div>
+  <div class="absolute bottom-0 left-0 w-full h-28 bg-gradient-to-t from-background to-transparent z-20"></div>
+</section>
+
+<!-- ═══════════════════ STICKY MENU NAV ═══════════════════ -->
+<div class="sticky top-[72px] bg-surface/96 backdrop-blur-sm z-40 py-4 border-b border-outline-variant/25 shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 overflow-x-auto">
+    <div class="flex justify-start md:justify-center space-x-8 md:space-x-12 whitespace-nowrap">
+      <a class="sticky-nav-link font-headline font-bold text-primary border-b-2 border-secondary pb-1 text-sm md:text-base" href="#mezze">Mezze</a>
+      <a class="sticky-nav-link font-headline font-bold text-on-surface hover:text-primary text-sm md:text-base pb-1" href="#mains">Main Dishes</a>
+      <a class="sticky-nav-link font-headline font-bold text-on-surface hover:text-primary text-sm md:text-base pb-1" href="#grills">Grills</a>
+      <a class="sticky-nav-link font-headline font-bold text-on-surface hover:text-primary text-sm md:text-base pb-1" href="#breads">Breads &amp; Sides</a>
+      <a class="sticky-nav-link font-headline font-bold text-on-surface hover:text-primary text-sm md:text-base pb-1" href="#desserts">Desserts</a>
+      <a class="sticky-nav-link font-headline font-bold text-on-surface hover:text-primary text-sm md:text-base pb-1" href="#drinks">Drinks</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ MENU CONTENT ═══════════════════ -->
+<div class="max-w-7xl mx-auto px-6 md:px-10 py-20 space-y-32">
+
+  <!-- ─── MEZZE STARTERS ─── -->
+  <section class="section-anchor" id="mezze">
+    <div class="flex flex-col lg:flex-row gap-16 items-start">
+      <!-- Section Header (Sticky on large screens) -->
+      <div class="w-full lg:w-1/3 lg:sticky lg:top-48">
+        <div class="flex items-center space-x-4 mb-4">
+          <span class="h-px w-10 bg-primary"></span>
+          <span class="text-primary font-bold tracking-widest text-xs uppercase">Appetizers · مقبلات</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-black font-headline text-on-surface mb-4">Mezze Starters</h2>
+        <p class="text-on-surface-variant leading-relaxed italic mb-2">
+          Small plates designed for communal sharing — <em>the mezze tradition</em> is the heart of Levantine dining culture, opening the palate to the journey ahead.
+        </p>
+        <p class="text-on-surface-variant text-sm leading-relaxed">
+          In Jordan, no meal begins without a mezze spread. Dishes arrive together at the center of the table, shared with the warmth of family.
+        </p>
+        <div class="mt-8 relative h-56 w-full rounded-2xl overflow-hidden shadow-2xl rotate-1">
+          <img
+            alt="Artisanal hummus with olive oil and pine nuts"
+            class="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVOVgnnMtCWuPjrkuNyaL-qjB2IyHKU_4m9PHS0GmjxBPseYfyT8yJLOB8npIsaKQWY5ocwgc6hcZ_Y4daEsQLXEohV206aJCgyD83yZe2jmQZP906x9qf9EMj_o1vVFuJT9o7Mjhg-Lfy25ceLLJ79Lm03ZIOsAkkcpG23DQ0EAMnmaBNIx1z28cWqgTAC6EQGs_xCc1XdFd8zox0MvbY2Q3HXVVRKdoO5dCLBLQ5weRmv1pAixSkmwfJmRjc0WXj7Zgn8dVCma8"
+          />
+        </div>
+      </div>
+
+      <!-- Mezze Items Grid -->
+      <div class="w-full lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="absolute -right-4 -bottom-4 arabesque-pattern w-24 h-24 bg-primary"></div>
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">restaurant</span>
+            <span class="price-tag text-xl">$12</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Hummus Bil-Lahme</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">حمص بالحمة</p>
+          <p class="text-on-surface-variant text-sm leading-snug">Silky-smooth chickpea hummus — hand-ground with tahini and lemon — topped with spiced minced lamb (<em>hashweh</em>), caramelized onion, toasted pine nuts, and a drizzle of cold-pressed olive oil. Served with warm taboon bread.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">energy_savings_leaf</span>
+            <span class="price-tag text-xl">$10</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Fattoush Salad</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">فتوش</p>
+          <p class="text-on-surface-variant text-sm leading-snug">A celebration of seasonal freshness — crisp romaine, vine-ripened tomatoes, Persian cucumber, radish, mint, and parsley, tossed with house-made toasted pita chips and a tangy <em>sumac</em>-pomegranate dressing. The sour-citrus sumac is Jordan's most beloved spice.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">outdoor_grill</span>
+            <span class="price-tag text-xl">$9</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Mutabbel</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">متبل</p>
+          <p class="text-on-surface-variant text-sm leading-snug">Fire-roasted whole eggplants, charred directly over flame to develop deep smokiness, blended with tahini, garlic, and lemon. Crowned with fresh pomegranate pearls, chopped parsley, and Souri olive oil. Richer and smokier than baba ganoush.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">skillet</span>
+            <span class="price-tag text-xl">$14</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Kibbeh Nayyeh</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">كبة نية</p>
+          <p class="text-on-surface-variant text-sm leading-snug">The Levantine answer to steak tartare. Finest quality raw lamb, minced by hand and combined with fine bulgur wheat, onion, and a seven-spice blend (<em>baharat</em>). Shaped and served chilled with raw onion rings, fresh mint, olive oil, and pita. A dish of the utmost trust.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden md:col-span-2">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">nature</span>
+            <span class="price-tag text-xl">$11</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Warak Dawali</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">ورق دوالي</p>
+          <p class="text-on-surface-variant text-sm leading-snug">Tender young grape vine leaves, hand-picked and hand-rolled around a fragrant filling of short-grain rice, fresh tomato, parsley, mint, and lemon zest. Slow-simmered in olive oil and lemon broth until silky. Served cold or warm with labneh. A labor of love passed down by Jordanian grandmothers.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">circle</span>
+            <span class="price-tag text-xl">$10</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Falafel Mansafna</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">فلافل منسفنا</p>
+          <p class="text-on-surface-variant text-sm leading-snug">Our house-recipe falafel made from whole dried fava beans and chickpeas soaked overnight, blended with onion, garlic, cumin, coriander, and fresh parsley. Fried to a deep golden crunch. Served with tahini sauce and fresh tomato salad.</p>
+        </div>
+
+        <div class="menu-item-card group p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container border border-outline-variant/10 relative overflow-hidden">
+          <div class="flex justify-between items-start mb-3">
+            <span class="material-symbols-outlined text-primary text-2xl">soup_kitchen</span>
+            <span class="price-tag text-xl">$8</span>
+          </div>
+          <h3 class="text-xl font-black font-headline mb-1 text-on-surface">Labneh bil Zayt</h3>
+          <p class="text-xs font-bold text-secondary mb-2 tracking-wide" dir="rtl">لبنة بالزيت</p>
+          <p class="text-on-surface-variant text-sm leading-snug">Thick strained yogurt — hung for 48 hours — served on a plate drizzled generously with Jordanian extra-virgin olive oil, dried za'atar herb blend, olives, and sliced tomatoes. A simple classic found on every Jordanian breakfast table.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabesque Divider -->
+  <div class="flex items-center gap-4 text-outline-variant">
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <span class="font-headline text-xl text-outline-variant">❧</span>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+  </div>
+
+  <!-- ─── MAIN DISHES ─── -->
+  <section class="section-anchor" id="mains">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-xs font-bold tracking-widest uppercase text-secondary">أطباق رئيسية</span>
+      <h2 class="text-4xl md:text-5xl font-black font-headline text-on-surface my-4">Main Traditions</h2>
+      <div class="h-1 w-24 bg-gradient-to-r from-transparent via-secondary to-transparent mx-auto"></div>
+      <p class="text-on-surface-variant mt-4 leading-relaxed">Jordan's most celebrated dishes — slow-cooked, generously portioned, and meant to be shared.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+      <!-- MANSAF — Featured Large Card -->
+      <div class="md:col-span-8 group relative rounded-2xl overflow-hidden bg-surface-container-highest flex flex-col md:flex-row h-auto md:h-[520px] shadow-xl border border-outline-variant/15">
+        <div class="w-full md:w-1/2 h-64 md:h-full">
+          <img
+            alt="Traditional Mansaf — Jordan's national dish"
+            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYILcADX5FsdtZnE8Bfm7DGPAfnC19epbRXj3KWi7HuIeR3p71ZvC9ZYlab46NMehDqO-l6R2Ll3QdsRutZcZ_H4TR8fMmGvmlA0y0y_AuoJqaFJzvCiN-Av5Wae_46fuz5Vt9Qem9lWPHLdqxEUAg5PkUolyVmUQQB7G4tjbyQAiE2bJWoEI1Kp7eFdHmi6ELW5seEQEWip7sV1MiLPkE_qgpS8PXi31rRH2ogjc_Rbsyjro0Tf_6s1AnQEwlTVQ2ftEXs403VFc"
+          />
+        </div>
+        <div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="badge-national">Jordan's National Dish</span>
+          </div>
+          <h3 class="text-3xl font-black font-headline mb-2 text-primary">Mansaf المنسف</h3>
+          <p class="text-secondary font-bold text-sm mb-4 tracking-wide">The Crown of the Jordanian Table</p>
+          <p class="text-on-surface-variant leading-relaxed mb-4">
+            Mansaf is Jordan's soul on a plate — a ceremonial dish of slow-cooked bone-in lamb simmered for hours in <em>jameed</em>, a dried and fermented sheep's yogurt unique to the Bedouin tradition of the Badia region. The rich, tangy jameed sauce (<em>shraak</em>) is poured over layers of paper-thin Bedouin bread, topped with long-grain basmati rice cooked in lamb broth, and garnished with fried almonds and pine nuts. Traditionally eaten standing, using only the right hand.
+          </p>
+          <p class="text-on-surface-variant text-sm leading-relaxed italic mb-6">
+            "Mansaf is not just food — it is how Jordanians celebrate weddings, welcome honored guests, and mourn the departed."
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-3xl font-black font-headline text-on-surface">$34</span>
+            <span class="text-xs text-on-surface-variant">Feeds 1–2 · Serves with yogurt sauce</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAQLUBA -->
+      <div class="md:col-span-4 menu-item-card p-8 rounded-2xl bg-surface-container-low flex flex-col border border-outline-variant/15">
+        <span class="material-symbols-outlined text-secondary mb-4 text-3xl">restaurant_menu</span>
+        <h3 class="text-2xl font-black font-headline mb-1 text-on-surface">Maqluba المقلوبة</h3>
+        <p class="text-secondary text-xs font-bold tracking-widest uppercase mb-3">The Upside-Down</p>
+        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+          One of Jordan's most theatrical dishes. Whole chicken, sliced eggplant, cauliflower, and tomatoes layered with rice in a large pot with saffron, cinnamon, allspice, and turmeric — then flipped dramatically upside-down to reveal a perfect dome. Served with yogurt and fresh salad.
+        </p>
+        <div class="mt-auto pt-4 border-t border-outline-variant/30 flex justify-between items-center">
+          <span class="price-tag text-2xl">$28</span>
+          <span class="text-xs font-bold uppercase text-secondary bg-secondary/10 px-2 py-1 rounded">Vegetarian option available</span>
+        </div>
+      </div>
+
+      <!-- ZARB — Bold featured card -->
+      <div class="md:col-span-5 menu-item-card p-10 rounded-2xl bg-primary text-white flex flex-col justify-between shadow-2xl relative overflow-hidden border-0">
+        <div class="absolute -right-8 -bottom-8 opacity-10">
+          <span class="material-symbols-outlined text-[140px]">local_fire_department</span>
+        </div>
+        <div>
+          <p class="text-secondary-container text-xs font-bold tracking-widest uppercase mb-3">Bedouin Desert Tradition</p>
+          <h3 class="text-3xl font-black font-headline mb-4">Bedouin Zarb الزرب</h3>
+          <p class="text-white/80 leading-relaxed mb-4">
+            The ancient Bedouin cooking method of the Wadi Rum desert — whole lamb quarters, chicken, and root vegetables sealed inside a <em>zarb</em> (underground clay oven) with hot coals above and below. Cooked for 4–5 hours in their own juices, the result is impossibly tender, smoke-kissed meat that falls off the bone. Served over saffron rice.
+          </p>
+          <p class="text-secondary-container text-sm italic">
+            "The zarb is the Bedouin gift to Jordan. No fire, no smoke — just earth and time."
+          </p>
+        </div>
+        <div class="flex items-baseline space-x-2 mt-6">
+          <span class="text-4xl font-black font-headline">$42</span>
+          <span class="text-xs uppercase font-bold text-secondary-container">Per Platter · Must pre-order 24hrs</span>
+        </div>
+      </div>
+
+      <!-- MUSAKHAN + FREEKEH + OUZI grid -->
+      <div class="md:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="menu-item-card p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-colors border border-outline-variant/10">
+          <h3 class="text-xl font-black font-headline mb-1">Musakhan مسخن</h3>
+          <p class="text-secondary text-xs font-bold tracking-wide uppercase mb-2">Palestinian-Jordanian Classic</p>
+          <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+            Roasted chicken rubbed with generous amounts of sumac and layered atop rounds of soft taboon bread soaked in chicken fat and draped with sweet caramelized onions braised in olive oil. The sumac gives it a striking purple hue and sour depth.
+          </p>
+          <span class="price-tag text-xl">$26</span>
+        </div>
+
+        <div class="menu-item-card p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-colors border border-outline-variant/10">
+          <h3 class="text-xl font-black font-headline mb-1">Freekeh Djaj فريكة</h3>
+          <p class="text-secondary text-xs font-bold tracking-wide uppercase mb-2">Ancient Green Wheat</p>
+          <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+            Young green durum wheat, harvested and roasted over open fire to create <em>freekeh</em>. Cooked with braised whole chicken legs, onion, cinnamon, and black pepper. Earthy, smoky, and deeply nourishing — one of the oldest grains in Levantine cooking.
+          </p>
+          <span class="price-tag text-xl">$24</span>
+        </div>
+
+        <div class="md:col-span-2 menu-item-card p-8 rounded-2xl bg-surface-container-highest flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border border-outline-variant/15">
+          <div class="flex-1">
+            <div class="flex items-center gap-2 mb-2">
+              <h3 class="text-2xl font-black font-headline">Ouzi أوزي</h3>
+              <span class="badge-national">Feast Dish</span>
+            </div>
+            <p class="text-secondary text-xs font-bold tracking-wide uppercase mb-2">The Ultimate Celebration</p>
+            <p class="text-on-surface-variant text-sm leading-relaxed">
+              A whole young lamb or shoulder slow-roasted in a sealed clay pot for 6–8 hours until the meat becomes impossibly tender and falls off the bone. Served over a mountain of saffron-and-cinnamon-scented rice with fried nuts. Traditionally prepared for weddings and special gatherings. Requires 48-hour advance reservation.
+            </p>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="price-tag text-3xl block">$48</span>
+            <span class="text-[11px] uppercase font-black text-secondary">Per Person · Min. 4 guests</span>
+          </div>
+        </div>
+
+        <div class="menu-item-card p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-colors border border-outline-variant/10">
+          <h3 class="text-xl font-black font-headline mb-1">Sayadieh سيادية</h3>
+          <p class="text-secondary text-xs font-bold tracking-wide uppercase mb-2">From the Red Sea</p>
+          <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+            Whole sea bass or snapper braised in a cumin-and-caramelized-onion broth, served atop golden rice cooked in the fish stock. Garnished with fried almonds and fresh lemon. A coastal Aqaba classic.
+          </p>
+          <span class="price-tag text-xl">$32</span>
+        </div>
+
+        <div class="menu-item-card p-7 rounded-2xl bg-surface-container-low hover:bg-surface-container-high transition-colors border border-outline-variant/10">
+          <h3 class="text-xl font-black font-headline mb-1">Fatteh فتة</h3>
+          <p class="text-secondary text-xs font-bold tracking-wide uppercase mb-2">Layered Comfort</p>
+          <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+            Layers of toasted pita bread, slow-cooked chickpeas, braised lamb, warm garlicky yogurt sauce, and crunchy pine nuts. Finished with a drizzle of clarified butter and sumac. The ultimate Jordanian comfort food.
+          </p>
+          <span class="price-tag text-xl">$22</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabesque Divider -->
+  <div class="flex items-center gap-4 text-outline-variant">
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <span class="font-headline text-xl text-outline-variant">❧</span>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+  </div>
+
+  <!-- ─── GRILLS & BREADS ─── -->
+  <section class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+    <!-- Grills -->
+    <div id="grills" class="section-anchor space-y-8">
+      <div>
+        <h2 class="text-4xl font-black font-headline text-on-surface border-l-4 border-secondary pl-6 mb-2">The Fire Grill</h2>
+        <p class="text-on-surface-variant text-sm pl-6 italic">مشاوي · Charcoal-grilled over fragrant wood</p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="menu-item-card flex items-start justify-between p-6 bg-white rounded-2xl shadow-sm hover:shadow-md border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-xl text-on-surface mb-1">Mixed Grill Platter</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">مشاوي مشكلة</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">A generous platter of <em>kafta</em> (spiced ground lamb with parsley), shish tawook (marinated chicken skewers), and prime lamb chops rubbed in Jordanian herb mix — all char-grilled over live charcoal. Served with grilled vegetables, tahini, and pita.</p>
+          </div>
+          <span class="price-tag text-xl shrink-0">$38</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-white rounded-2xl shadow-sm hover:shadow-md border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-xl text-on-surface mb-1">Jordanian Lamb Chops</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">ضلوع خروف</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Tender rack of lamb chops marinated overnight in a blend of hand-picked Jordanian wild herbs — thyme, rosemary, sumac, and black pepper — then grilled to perfection. Served with roasted baby potatoes and salad.</p>
+          </div>
+          <span class="price-tag text-xl shrink-0">$36</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-white rounded-2xl shadow-sm hover:shadow-md border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-xl text-on-surface mb-1">Shish Kafta</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">كفتة شيش</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Hand-seasoned ground lamb blended with finely grated onion, flat-leaf parsley, and a seven-spice mix (<em>baharat</em>), formed on skewers and grilled. Served with tahini and grilled tomato.</p>
+          </div>
+          <span class="price-tag text-xl shrink-0">$24</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-white rounded-2xl shadow-sm hover:shadow-md border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-xl text-on-surface mb-1">Whole Roasted Chicken</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">دجاج مشوي</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Free-range chicken marinated in lemon, garlic, and mixed Jordanian spices, split and grilled over charcoal. Served with garlic toum and taboon bread.</p>
+          </div>
+          <span class="price-tag text-xl shrink-0">$22</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Breads & Sides -->
+    <div id="breads" class="section-anchor space-y-8">
+      <div>
+        <h2 class="text-4xl font-black font-headline text-on-surface border-l-4 border-primary pl-6 mb-2">Bread &amp; Hearth</h2>
+        <p class="text-on-surface-variant text-sm pl-6 italic">خبز وملحق · Stone-fired and slow-cooked sides</p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="menu-item-card flex items-start justify-between p-6 bg-surface-container-low rounded-2xl border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-lg text-on-surface mb-1">Taboon Bread</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">خبز طابون</p>
+            <p class="text-sm text-on-surface-variant">Traditional wheat bread baked directly on hot stones inside a clay taboon oven. Thick, chewy, with a slightly charred base. The cornerstone of every Jordanian meal.</p>
+          </div>
+          <span class="price-tag text-lg shrink-0">$4</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-surface-container-low rounded-2xl border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-lg text-on-surface mb-1">Jordanian Rice</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">رز أردني</p>
+            <p class="text-sm text-on-surface-variant">Long-grain basmati cooked in lamb broth with fried vermicelli noodles and a pinch of turmeric. A classic Jordanian side dish.</p>
+          </div>
+          <span class="price-tag text-lg shrink-0">$6</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-surface-container-low rounded-2xl border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-lg text-on-surface mb-1">Roasted Vegetables</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">خضار مشوية</p>
+            <p class="text-sm text-on-surface-variant">Seasonal vegetables — zucchini, eggplant, bell pepper, and tomato — charred over flame and dressed in olive oil, lemon, and za'atar.</p>
+          </div>
+          <span class="price-tag text-lg shrink-0">$7</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-surface-container-low rounded-2xl border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-lg text-on-surface mb-1">Tahini Sauce</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">طحينة</p>
+            <p class="text-sm text-on-surface-variant">House-ground sesame paste blended with lemon juice, garlic, and cold water until perfectly creamy. Jordan's universal condiment.</p>
+          </div>
+          <span class="price-tag text-lg shrink-0">$4</span>
+        </div>
+
+        <div class="menu-item-card flex items-start justify-between p-6 bg-surface-container-low rounded-2xl border border-outline-variant/10">
+          <div class="flex-1 pr-4">
+            <h4 class="font-headline font-bold text-lg text-on-surface mb-1">Lentil Soup</h4>
+            <p class="text-xs font-bold text-secondary uppercase tracking-wide mb-2">شوربة عدس</p>
+            <p class="text-sm text-on-surface-variant">Traditional red lentil soup with caramelized onions, cumin, turmeric, and a squeeze of lemon. Comfort in a bowl, every Jordanian household's winter staple.</p>
+          </div>
+          <span class="price-tag text-lg shrink-0">$7</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabesque Divider -->
+  <div class="flex items-center gap-4 text-outline-variant">
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <span class="font-headline text-xl text-outline-variant">❧</span>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+  </div>
+
+  <!-- ─── DESSERTS ─── -->
+  <section class="bg-surface-container-high/25 -mx-6 md:-mx-10 px-6 md:px-10 py-24 rounded-3xl section-anchor" id="desserts">
+    <div class="max-w-5xl mx-auto text-center mb-16">
+      <span class="material-symbols-outlined text-secondary text-5xl mb-4 block">bakery_dining</span>
+      <span class="text-xs font-bold tracking-widest uppercase text-secondary">حلويات · Sweets</span>
+      <h2 class="text-4xl md:text-5xl font-black font-headline text-on-surface my-4">Sweet Finales</h2>
+      <div class="h-1 w-24 bg-gradient-to-r from-transparent via-secondary to-transparent mx-auto"></div>
+      <p class="text-on-surface-variant mt-4">The golden legacies of Levantine pastry craft — scented with rose water, orange blossom, and pure honey.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+
+      <!-- KNAFEH — Featured -->
+      <div class="md:col-span-6 group relative h-72 md:h-96 rounded-2xl overflow-hidden">
+        <img
+          alt="Knafeh Nabulsieh with melted cheese and pistachios"
+          class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMIyVokM_JYju61vDpWp-XIm-onlmMk7QRlvgUCRUcthN4vi0F-Mv-3qTQ1gS42DtxHfcVkGx2ejkg_z0L-m0XxYcASLQge42FvhRfR-269BQUoj1jNkYWICKjbX6COuxEk6i5YsJKQ4w6LjxlTKl5L0blqLhlYMAd1enBl2Sa9W9HmmOeguag5qAREFnVqsTuo8cRj2Q22zJg9sKp_z_54fhzDxE2VfNUloeF4Q1L2fMJA5YC4DNGIksRZ-7J-x1P6Aq8v1guwDY"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent flex flex-col justify-end p-8">
+          <span class="badge-national mb-2 self-start">Levantine Icon</span>
+          <h3 class="text-2xl font-black font-headline text-white mb-1">Knafeh Nabulsieh كنافة نابلسية</h3>
+          <p class="text-white/80 text-sm mb-3 leading-relaxed">Shredded kataifi pastry layered with soft white Nabulsi cheese, soaked in a fragrant sugar syrup infused with rose water and orange blossom, then sprinkled with crushed green pistachios. Served hot. A symphony of textures and aromas.</p>
+          <span class="text-secondary-container font-headline font-bold text-2xl">$11</span>
+        </div>
+      </div>
+
+      <!-- Other Desserts -->
+      <div class="md:col-span-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <div class="menu-item-card bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-black font-headline text-on-surface mb-1">Baklawa بقلاوة</h3>
+            <p class="text-secondary text-xs font-bold uppercase tracking-wide mb-2">Signature Assortment</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">An assortment of our house baklawa — diamond-cut phyllo pastry layered with ground pistachios, cashews, and walnuts, baked golden and drenched in amber honey-rose water syrup.</p>
+          </div>
+          <span class="price-tag text-xl mt-4">$13</span>
+        </div>
+
+        <div class="menu-item-card bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-black font-headline text-on-surface mb-1">Muhallabia محلبية</h3>
+            <p class="text-secondary text-xs font-bold uppercase tracking-wide mb-2">Milk Pudding</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Silky-smooth milk pudding set with rice flour and scented with orange blossom water. Chilled and topped with crushed pistachios, rose petals, and a drizzle of pomegranate molasses.</p>
+          </div>
+          <span class="price-tag text-xl mt-4">$8</span>
+        </div>
+
+        <div class="menu-item-card bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-black font-headline text-on-surface mb-1">Qatayef قطايف</h3>
+            <p class="text-secondary text-xs font-bold uppercase tracking-wide mb-2">Stuffed Pancakes</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Soft mini pancakes folded and stuffed with sweet white cheese or crushed walnuts with cinnamon, then pan-fried golden and soaked in sugar syrup. A beloved Ramadan tradition found across all of Jordan.</p>
+          </div>
+          <span class="price-tag text-xl mt-4">$9</span>
+        </div>
+
+        <div class="menu-item-card bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-black font-headline text-on-surface mb-1">Om Ali أم علي</h3>
+            <p class="text-secondary text-xs font-bold uppercase tracking-wide mb-2">Bread Pudding</p>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Layers of puffed pastry soaked in warm sweetened milk with cream, raisins, coconut flakes, and chopped nuts — baked until golden and bubbling. Jordan's answer to bread pudding.</p>
+          </div>
+          <span class="price-tag text-xl mt-4">$10</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabesque Divider -->
+  <div class="flex items-center gap-4 text-outline-variant">
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <span class="font-headline text-xl text-outline-variety">❧</span>
+    <span class="font-headline text-2xl text-secondary-container">✦</span>
+    <div class="flex-1 h-px bg-outline-variant/40"></div>
+  </div>
+
+  <!-- ─── DRINKS ─── -->
+  <section class="max-w-4xl mx-auto section-anchor" id="drinks">
+    <div class="bg-surface-container rounded-3xl p-10 md:p-14 relative overflow-hidden border border-outline-variant/15">
+      <div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-widest uppercase text-secondary block mb-2">مشروبات · Beverages</span>
+          <h2 class="text-4xl font-black font-headline text-on-surface mb-2">Elixirs &amp; Brews</h2>
+          <p class="text-on-surface-variant italic">Traditional refreshments from the Jordanian tradition</p>
+        </div>
+        <span class="material-symbols-outlined text-7xl text-primary opacity-20 mt-4 md:mt-0">local_cafe</span>
+      </div>
+
+      <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Jallab جلاب</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Rose water syrup, grape juice, raisins, crushed ice, and topped with pine nuts. A cooling Levantine classic.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$7</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Tamarind Juice تمر هندي</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Traditional sweet-sour tamarind pod extract blended with sugar and fresh lemon. A refreshing ancient remedy.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$6</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Sage Tea مريمية</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Wild hand-picked Jordanian sage (<em>mirimieh</em>) steeped in boiling water. Sipped after meals for digestion. The Bedouin's oldest herbal remedy.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$5</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Arabic Coffee قهوة عربية</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Lightly roasted green coffee beans brewed with green cardamom pods and a whisper of saffron. Served in small <em>finjan</em> cups. The symbol of Bedouin hospitality — refusal is considered rude.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$5</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Mint Lemonade ليمون بالنعناع</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Freshly squeezed Palestinian lemons blended with fresh garden mint and a drizzle of sugar. Served over crushed ice.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$6</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Ayran عيران</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Traditional cold yogurt drink whisked with water, a pinch of salt, and dried mint. The perfect companion to a rich Mansaf meal.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$5</div>
+        </div>
+
+        <div class="flex justify-between items-start border-b border-outline-variant/30 pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Turkish Coffee تركي</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Finely ground dark roast coffee simmered in a copper <em>cezve</em> until frothy. Served with a piece of dark chocolate and a glass of cold water.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$5</div>
+        </div>
+
+        <div class="flex justify-between items-start pb-5">
+          <div class="flex-1 pr-4">
+            <div class="font-bold text-on-surface font-headline">Karak Tea شاي كرك</div>
+            <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Strong black tea simmered with evaporated milk, cardamom, saffron, and cinnamon. Amman's beloved street tea, now elevated.</p>
+          </div>
+          <div class="price-tag text-lg shrink-0">$6</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Reserve CTA -->
+  <section class="text-center py-8">
+    <div class="bg-primary rounded-3xl p-12 max-w-3xl mx-auto relative overflow-hidden">
+      <div class="absolute inset-0 arabesque-pattern bg-white opacity-5 pointer-events-none"></div>
+      <h2 class="font-headline text-3xl md:text-4xl font-bold text-white mb-4 relative z-10">Ready to Dine with Us?</h2>
+      <p class="text-white/80 mb-8 relative z-10 text-lg">Book your table and let us take you on a journey through Jordan.</p>
+      <a href="index.html#reservations" class="relative z-10 inline-flex items-center gap-2 bg-secondary-container text-on-secondary-container px-10 py-4 rounded-xl font-extrabold text-lg hover:bg-secondary-fixed hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+        <span class="material-symbols-outlined">event_available</span>
+        Reserve Your Table · احجز طاولتك
+      </a>
+    </div>
+  </section>
+
+</div><!-- /menu-content -->
+</main>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="bg-stone-900 text-stone-300 py-12 px-6 md:px-10 mt-12">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-stone-700/50">
+      <div class="text-center md:text-left">
+        <div class="font-headline font-black text-2xl text-orange-200 mb-1">Mansafna منسفنا</div>
+        <p class="text-stone-400 text-sm">Jordan's culinary bridge to the modern world.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-8">
+        <a class="text-stone-400 hover:text-secondary-container transition-colors text-sm" href="index.html">Home</a>
+        <a class="text-stone-400 hover:text-secondary-container transition-colors text-sm" href="index.html#about">About</a>
+        <a class="text-stone-400 hover:text-secondary-container transition-colors text-sm" href="index.html#reservations">Reservations</a>
+        <a class="text-stone-400 hover:text-secondary-container transition-colors text-sm" href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="pt-6 text-center text-stone-500 text-sm">
+      © 1985–2026 Mansafna منسفنا — The Modern Caravanserai. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Highlight active section in sticky menu nav
+  const sections = document.querySelectorAll('.section-anchor');
+  const navLinks = document.querySelectorAll('.sticky-nav-link');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.classList.remove('text-primary', 'border-b-2', 'border-secondary');
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.classList.add('text-primary', 'border-b-2', 'border-secondary');
+          }
+        });
+      }
+    });
+  }, { rootMargin: '-100px 0px -60% 0px' });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+</body>
+</html>

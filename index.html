@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mansafna منسفنا | Authentic Jordanian Restaurant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "on-surface-variant": "#59413a",
+          "surface-container": "#ffe9e2",
+          "on-primary-fixed": "#390c00",
+          "surface-container-low": "#fff1ec",
+          "on-secondary": "#ffffff",
+          "inverse-on-surface": "#ffede7",
+          "error-container": "#ffdad6",
+          "tertiary-fixed-dim": "#ffb4a5",
+          "on-tertiary-fixed": "#3e0400",
+          "surface": "#fff8f6",
+          "on-background": "#2a170f",
+          "outline-variant": "#e1bfb5",
+          "on-primary-container": "#ffeee9",
+          "primary-fixed": "#ffdbcf",
+          "secondary": "#795900",
+          "on-error": "#ffffff",
+          "background": "#fff8f6",
+          "on-secondary-container": "#715300",
+          "outline": "#8d7168",
+          "surface-tint": "#aa3600",
+          "surface-dim": "#f8d2c4",
+          "primary-container": "#c1440e",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#ffb59c",
+          "primary": "#9b3100",
+          "surface-variant": "#ffdbce",
+          "surface-bright": "#fff8f6",
+          "tertiary-container": "#ad5442",
+          "on-primary-fixed-variant": "#822800",
+          "on-surface": "#2a170f",
+          "tertiary-fixed": "#ffdad3",
+          "secondary-container": "#ffc641",
+          "on-secondary-container": "#715300",
+          "tertiary": "#8e3d2c",
+          "secondary-fixed": "#ffdfa0",
+          "surface-container-high": "#ffe2d8",
+          "surface-container-highest": "#ffdbce",
+          "secondary-fixed-dim": "#f6be39",
+          "inverse-primary": "#ffb59c",
+          "inverse-surface": "#422b22",
+          "on-tertiary": "#ffffff"
+        },
+        borderRadius: {
+          DEFAULT: "0.125rem",
+          lg: "0.25rem",
+          xl: "0.5rem",
+          "2xl": "0.75rem",
+          "3xl": "1rem",
+          full: "9999px"
+        },
+        fontFamily: {
+          headline: ["Noto Serif", "serif"],
+          body: ["Manrope", "sans-serif"],
+          label: ["Manrope", "sans-serif"]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  * { scroll-behavior: smooth; }
+  body {
+    background-color: #fff8f6;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 86c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zm66 3c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zm-46-45c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm26 18c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm16-24c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zM21 37c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm47 0c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm-21-4c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm38 32c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zM27 71c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm-7-24c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm34-33c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1zm-5-23c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1z' fill='%239b3100' fill-opacity='0.025' fill-rule='evenodd'/%3E%3C/svg%3E");
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .arabesque-pattern {
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 7.5L40 10l-7.5 2.5L30 20l-2.5-7.5L20 10l7.5-2.5L30 0zm0 40l2.5 7.5L40 50l-7.5 2.5L30 60l-2.5-7.5L20 50l7.5-2.5L30 40zM10 20l2.5 7.5L20 30l-7.5 2.5L10 40l-2.5-7.5L0 30l7.5-2.5L10 20zm40 0l2.5 7.5L60 30l-7.5 2.5L50 40l-2.5-7.5L40 30l7.5-2.5L50 20z' fill='%23795900' fill-rule='evenodd'/%3E%3C/svg%3E");
+  }
+  .nav-link { transition: all 0.3s ease; }
+  .nav-link:hover { color: #9b3100; }
+  .nav-link.active { color: #795900; border-bottom: 2px solid #795900; padding-bottom: 4px; }
+  .gallery-img { transition: transform 0.5s ease, box-shadow 0.3s ease; }
+  .gallery-img:hover { transform: scale(1.03); box-shadow: 0 20px 40px rgba(44,24,16,0.2); }
+  .feature-card { transition: all 0.4s ease; }
+  .feature-card:hover { transform: translateY(-8px); box-shadow: 0 24px 48px rgba(155,49,0,0.12); }
+  .arabic-divider {
+    display: flex; align-items: center; gap: 1rem; margin: 2rem 0;
+  }
+  .arabic-divider::before, .arabic-divider::after {
+    content: ''; flex: 1; height: 1px; background: linear-gradient(to right, transparent, #e1bfb5, transparent);
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-content { animation: fadeInUp 0.8s ease forwards; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: flex; }
+</style>
+</head>
+<body class="font-body text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+
+<!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+  <div class="flex justify-between items-center px-6 md:px-10 py-4 max-w-7xl mx-auto">
+    <!-- Logo -->
+    <a href="index.html" class="flex flex-col leading-tight">
+      <span class="text-xl md:text-2xl font-black font-headline text-orange-900 tracking-tight">Mansafna</span>
+      <span class="text-base md:text-lg font-headline text-secondary tracking-wider" dir="rtl">منسفنا</span>
+    </a>
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex items-center space-x-8">
+      <a class="nav-link active font-semibold tracking-wide text-sm" href="index.html">Home</a>
+      <a class="nav-link font-semibold tracking-wide text-sm text-stone-700" href="menu.html">Menu</a>
+      <a class="nav-link font-semibold tracking-wide text-sm text-stone-700" href="#about">About</a>
+      <a class="nav-link font-semibold tracking-wide text-sm text-stone-700" href="#reservations">Reservations</a>
+      <a class="nav-link font-semibold tracking-wide text-sm text-stone-700" href="#contact">Contact</a>
+    </div>
+    <!-- CTA -->
+    <div class="flex items-center gap-3">
+      <a href="#reservations" class="bg-primary-container text-white px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-primary transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+        Reserve Now
+      </a>
+      <!-- Mobile hamburger -->
+      <button class="md:hidden p-2 text-on-background" id="menuBtn" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu md:hidden flex-col bg-white border-t border-outline-variant/20 px-6 py-4 space-y-4" id="mobileMenu">
+    <a class="block font-semibold text-secondary" href="index.html">Home</a>
+    <a class="block font-semibold text-stone-700" href="menu.html">Menu</a>
+    <a class="block font-semibold text-stone-700" href="#about">About</a>
+    <a class="block font-semibold text-stone-700" href="#reservations">Reservations</a>
+    <a class="block font-semibold text-stone-700" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+<section class="relative h-screen min-h-[680px] flex items-center overflow-hidden" id="home">
+  <!-- Background image with overlay -->
+  <div class="absolute inset-0 z-0">
+    <img
+      class="w-full h-full object-cover"
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlbW0gCgmJneQCao57pPWrhKtff1h6Nje5ksHioUvRH8mDR8kcZwHqmCHRJ6FyMgdHTwXMQ_9ZM5xhBhTvMm9JRUMD4gviml5Obvy5morkxBXSQ93xENp4XoQgKc_RoSKPovbc_G3ReuEl-TwPEIrrRVnsoLSip3nyEWw5rGSkSFySCVuJumL3TXMWwkbaDoXYYPSUU_qVXgTucV0ggDt6zsTvnw6ikNDGKjAAW4pYCA6vIrFfmRxKtEH9XkupaON18_Te4kYDqlc"
+      alt="Traditional Jordanian Mansaf - Jordan's national dish"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-stone-950/98 via-stone-950/85 to-stone-950/60"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/70 via-stone-950/20 to-transparent"></div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-10 w-full">
+    <div class="max-w-2xl space-y-6 hero-content">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container/20 border border-secondary-container/40 text-secondary-container font-bold text-xs tracking-widest uppercase backdrop-blur-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+        Since 1985 · عمّان، الأردن
+      </span>
+
+      <h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-black text-white leading-tight tracking-tight">
+        A Journey Through<br/>
+        <span class="text-secondary-container">Jordanian</span> Flavors
+      </h1>
+
+      <div class="border-l-4 border-secondary pl-6 space-y-1">
+        <p class="text-xl text-white/80 font-light italic">
+          Authentic tastes from the heart of Jordan
+        </p>
+        <p class="text-2xl text-secondary-container font-headline font-bold" dir="rtl">
+          نكهات أصيلة من قلب الأردن
+        </p>
+      </div>
+
+      <div class="pt-6 flex flex-wrap gap-4">
+        <a href="menu.html" class="bg-gradient-to-tr from-secondary to-yellow-600 text-white px-10 py-4 rounded-xl font-extrabold text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+          Explore Our Menu
+        </a>
+        <a href="#about" class="border-2 border-white/30 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/10 backdrop-blur-sm transition-all duration-300">
+          Our Story
+        </a>
+      </div>
+
+      <!-- Quick info strip -->
+      <div class="pt-4 flex flex-wrap gap-6 text-white/60 text-sm">
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-base text-secondary-container">schedule</span>
+          Open Daily 12pm – 11pm
+        </span>
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-base text-secondary-container">location_on</span>
+          Rainbow Street, Amman
+        </span>
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-base text-secondary-container">phone</span>
+          +962 6 465 0000
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/40 animate-bounce">
+    <span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+  </div>
+</section>
+
+<!-- ═══════════════════ PILLARS SECTION ═══════════════════ -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto relative">
+  <div class="absolute top-0 right-0 w-72 h-72 arabesque-pattern pointer-events-none rounded-full"></div>
+
+  <div class="text-center mb-16 space-y-4">
+    <span class="text-xs font-bold tracking-widest uppercase text-secondary">Our Promise</span>
+    <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary">The Pillars of Our Kitchen</h2>
+    <div class="w-24 h-1 bg-gradient-to-r from-secondary to-primary-container mx-auto rounded-full"></div>
+    <p class="text-on-surface-variant max-w-xl mx-auto text-lg leading-relaxed">
+      Blending ancient culinary wisdom with modern hospitality to bring you an unparalleled Jordanian dining experience.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="feature-card group p-10 bg-surface-container-low rounded-2xl relative overflow-hidden border border-outline-variant/20">
+      <div class="absolute -bottom-6 -right-6 w-28 h-28 arabesque-pattern rounded-full"></div>
+      <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-300">
+        <span class="material-symbols-outlined text-3xl">auto_stories</span>
+      </div>
+      <h3 class="font-headline text-2xl font-bold mb-4">Authentic Recipes</h3>
+      <p class="text-on-surface-variant leading-relaxed">Traditional methods passed through generations, preserved with respect and pride — every dish tells a story rooted in Jordanian heritage.</p>
+    </div>
+
+    <div class="feature-card group p-10 bg-surface-container-highest rounded-2xl border-t-4 border-secondary relative overflow-hidden">
+      <div class="bg-secondary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-8 text-secondary group-hover:scale-110 group-hover:bg-secondary/20 transition-all duration-300">
+        <span class="material-symbols-outlined text-3xl">history_edu</span>
+      </div>
+      <h3 class="font-headline text-2xl font-bold mb-4">Family Tradition Since 1985</h3>
+      <p class="text-on-surface-variant leading-relaxed">A legacy of Bedouin hospitality that treats every guest like family, rooted in the generous spirit of the Jordanian people.</p>
+    </div>
+
+    <div class="feature-card group p-10 bg-surface-container-low rounded-2xl relative overflow-hidden border border-outline-variant/20">
+      <div class="absolute -bottom-6 -right-6 w-28 h-28 arabesque-pattern rounded-full"></div>
+      <div class="bg-tertiary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-8 text-tertiary group-hover:scale-110 group-hover:bg-tertiary/20 transition-all duration-300">
+        <span class="material-symbols-outlined text-3xl">potted_plant</span>
+      </div>
+      <h3 class="font-headline text-2xl font-bold mb-4">Farm-to-Table Ingredients</h3>
+      <p class="text-on-surface-variant leading-relaxed">We source only the freshest, locally harvested produce from the Jordan Highlands, the Jordan Valley, and the Dead Sea region.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT / STORY SECTION ═══════════════════ -->
+<section class="py-24 bg-surface-container-low/60" id="about">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row items-center gap-16">
+    <!-- Image side -->
+    <div class="w-full md:w-1/2 relative">
+      <div class="absolute -inset-3 border-4 border-outline-variant/25 rounded-2xl -z-10 translate-x-6 translate-y-6"></div>
+      <img
+        class="w-full aspect-[4/5] object-cover rounded-2xl shadow-2xl"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY1WO798b3CYTj_KontKn7ViFzWVSWVF3O7fN9A9JGQtXvboiM1HkK_S0cgnin75D2pj-VB2ChTfkKnklcrcWnmvtco7ULIXD5NBUM1h4Kexe8aq01Tkbnf98v3KoKMz5fTGvpWfatEy43gQ7qBnXs_Q6rNtc8-tqFhiQI4BpeSLM2vAp2j_RDrGDiMkQAkDBMknwsdpSlUiFLCDVSvuEZCiNhfOmuRkkeWdre4UJrvgR6lRuOb00o-k94F5nsXAVrOf7_wQVoiJo"
+        alt="Jordanian mezze spread with hummus, falafel, and fresh bread"
+      />
+    </div>
+
+    <!-- Text side -->
+    <div class="w-full md:w-1/2 space-y-8">
+      <span class="text-xs font-bold tracking-widest uppercase text-secondary">Our Heritage</span>
+      <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary leading-tight">The Soul of the Levant</h2>
+
+      <p class="text-lg text-on-surface-variant leading-relaxed">
+        Mansafna — meaning <em>"the threshing floor"</em> in Arabic — was born from a simple belief: that food is the most honest expression of culture. Founded in 1985 by the Abu Hassan family in Amman, our restaurant has been a pilgrimage site for those seeking the true soul of Jordanian cooking.
+      </p>
+      <p class="text-lg text-on-surface-variant leading-relaxed">
+        From the rhythmic grind of the coffee pestle to the aromatic steam of freshly baked taboon bread, every moment at Mansafna is a narrative of heritage. Our recipes have been passed down three generations, evolving only in presentation — never in spirit.
+      </p>
+
+      <div class="grid grid-cols-2 gap-8 py-4">
+        <div class="border-l-4 border-secondary pl-4">
+          <span class="text-4xl font-headline font-black text-secondary block">38+</span>
+          <p class="text-sm uppercase tracking-widest font-bold text-on-surface-variant mt-1">Years of Excellence</p>
+        </div>
+        <div class="border-l-4 border-primary pl-4">
+          <span class="text-4xl font-headline font-black text-primary block">150+</span>
+          <p class="text-sm uppercase tracking-widest font-bold text-on-surface-variant mt-1">Authentic Dishes</p>
+        </div>
+        <div class="border-l-4 border-tertiary pl-4">
+          <span class="text-4xl font-headline font-black text-tertiary block">50K+</span>
+          <p class="text-sm uppercase tracking-widest font-bold text-on-surface-variant mt-1">Guests Welcomed</p>
+        </div>
+        <div class="border-l-4 border-secondary pl-4">
+          <span class="text-4xl font-headline font-black text-secondary block">3</span>
+          <p class="text-sm uppercase tracking-widest font-bold text-on-surface-variant mt-1">Generations of Chefs</p>
+        </div>
+      </div>
+
+      <a href="menu.html" class="inline-flex items-center gap-2 text-primary font-bold group">
+        <span class="border-b-2 border-primary group-hover:pb-1 transition-all">Explore the Full Menu</span>
+        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SIGNATURE DISHES PREVIEW ═══════════════════ -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+  <div class="text-center mb-16 space-y-4">
+    <span class="text-xs font-bold tracking-widest uppercase text-secondary">Must Try</span>
+    <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary">Signature Jordanian Dishes</h2>
+    <div class="w-24 h-1 bg-gradient-to-r from-secondary to-primary-container mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Mansaf -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-500 h-80">
+      <img
+        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYILcADX5FsdtZnE8Bfm7DGPAfnC19epbRXj3KWi7HuIeR3p71ZvC9ZYlab46NMehDqO-l6R2Ll3QdsRutZcZ_H4TR8fMmGvmlA0y0y_AuoJqaFJzvCiN-Av5Wae_46fuz5Vt9Qem9lWPHLdqxEUAg5PkUolyVmUQQB7G4tjbyQAiE2bJWoEI1Kp7eFdHmi6ELW5seEQEWip7sV1MiLPkE_qgpS8PXi31rRH2ogjc_Rbsyjro0Tf_6s1AnQEwlTVQ2ftEXs403VFc"
+        alt="Mansaf - Jordan's national dish"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-900/30 to-transparent"></div>
+      <div class="absolute bottom-0 left-0 right-0 p-6">
+        <span class="text-secondary-container text-xs font-bold tracking-widest uppercase mb-2 block">National Treasure</span>
+        <h3 class="font-headline text-2xl font-bold text-white mb-1">Mansaf المنسف</h3>
+        <p class="text-white/70 text-sm mb-3">Slow-cooked lamb in jameed sauce over fragrant rice with pine nuts</p>
+        <div class="flex justify-between items-center">
+          <span class="text-secondary-container font-headline font-black text-xl">$34</span>
+          <a href="menu.html#mains" class="bg-secondary text-white px-4 py-1.5 rounded-full text-sm font-bold hover:bg-secondary-container hover:text-on-secondary-container transition-all">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Knafeh -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-500 h-80">
+      <img
+        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMIyVokM_JYju61vDpWp-XIm-onlmMk7QRlvgUCRUcthN4vi0F-Mv-3qTQ1gS42DtxHfcVkGx2ejkg_z0L-m0XxYcASLQge42FvhRfR-269BQUoj1jNkYWICKjbX6COuxEk6i5YsJKQ4w6LjxlTKl5L0blqLhlYMAd1enBl2Sa9W9HmmOeguag5qAREFnVqsTuo8cRj2Q22zJg9sKp_z_54fhzDxE2VfNUloeF4Q1L2fMJA5YC4DNGIksRZ-7J-x1P6Aq8v1guwDY"
+        alt="Knafeh Nabulsieh"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-900/30 to-transparent"></div>
+      <div class="absolute bottom-0 left-0 right-0 p-6">
+        <span class="text-secondary-container text-xs font-bold tracking-widest uppercase mb-2 block">Levantine Legend</span>
+        <h3 class="font-headline text-2xl font-bold text-white mb-1">Knafeh كنافة</h3>
+        <p class="text-white/70 text-sm mb-3">Shredded pastry with white cheese and rose water syrup</p>
+        <div class="flex justify-between items-center">
+          <span class="text-secondary-container font-headline font-black text-xl">$11</span>
+          <a href="menu.html#desserts" class="bg-secondary text-white px-4 py-1.5 rounded-full text-sm font-bold hover:bg-secondary-container hover:text-on-secondary-container transition-all">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mezze -->
+    <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-500 h-80">
+      <img
+        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVOVgnnMtCWuPjrkuNyaL-qjB2IyHKU_4m9PHS0GmjxBPseYfyT8yJLOB8npIsaKQWY5ocwgc6hcZ_Y4daEsQLXEohV206aJCgyD83yZe2jmQZP906x9qf9EMj_o1vVFuJT9o7Mjhg-Lfy25ceLLJ79Lm03ZIOsAkkcpG23DQ0EAMnmaBNIx1z28cWqgTAC6EQGs_xCc1XdFd8zox0MvbY2Q3HXVVRKdoO5dCLBLQ5weRmv1pAixSkmwfJmRjc0WXj7Zgn8dVCma8"
+        alt="Jordanian Mezze spread"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-900/30 to-transparent"></div>
+      <div class="absolute bottom-0 left-0 right-0 p-6">
+        <span class="text-secondary-container text-xs font-bold tracking-widest uppercase mb-2 block">Communal Sharing</span>
+        <h3 class="font-headline text-2xl font-bold text-white mb-1">Mezze مزة</h3>
+        <p class="text-white/70 text-sm mb-3">Hummus bil-lahme, fattoush, mutabbel & warak dawali</p>
+        <div class="flex justify-between items-center">
+          <span class="text-secondary-container font-headline font-black text-xl">From $9</span>
+          <a href="menu.html#mezze" class="bg-secondary text-white px-4 py-1.5 rounded-full text-sm font-bold hover:bg-secondary-container hover:text-on-secondary-container transition-all">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-12">
+    <a href="menu.html" class="inline-flex items-center gap-2 border-2 border-primary text-primary px-8 py-3 rounded-xl font-bold hover:bg-primary hover:text-white transition-all duration-300">
+      <span>View Full Menu</span>
+      <span class="material-symbols-outlined">arrow_right_alt</span>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════ QUOTE SECTION ═══════════════════ -->
+<section class="py-24 text-center px-6 bg-primary relative overflow-hidden">
+  <div class="absolute inset-0 arabesque-pattern opacity-10 pointer-events-none" style="background-color: transparent;"></div>
+  <div class="max-w-4xl mx-auto relative z-10">
+    <span class="material-symbols-outlined text-6xl text-white/20 mb-6 block">format_quote</span>
+    <p class="font-headline text-3xl md:text-4xl italic text-white leading-relaxed">
+      "Hospitality in Jordan is not just a service; it is a sacred duty of the host to ensure the traveler leaves as a friend."
+    </p>
+    <p class="font-headline text-xl italic text-secondary-container mt-4 leading-relaxed" dir="rtl">
+      "الضيافة في الأردن ليست خدمة فحسب، بل واجب مقدس يضمن أن يغادر المسافر كصديق."
+    </p>
+    <div class="mt-8 flex justify-center items-center gap-4">
+      <div class="h-px w-12 bg-white/30"></div>
+      <p class="font-bold text-secondary-container uppercase tracking-widest text-sm">Mansafna Philosophy</p>
+      <div class="h-px w-12 bg-white/30"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SPICE GALLERY ═══════════════════ -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+  <div class="text-center mb-16 space-y-4">
+    <span class="text-xs font-bold tracking-widest uppercase text-secondary">A Feast for the Eyes</span>
+    <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary">The Jordanian Table</h2>
+    <div class="w-24 h-1 bg-gradient-to-r from-secondary to-primary-container mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="gallery-img rounded-2xl overflow-hidden h-48 md:h-64 col-span-2 md:col-span-2">
+      <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnUYF9d2ry1AyqYWaPmUTDOLm6DDYZuo5FojiRDynurGGNOMvfdeiwJEiAwqn7NdZR7BQ1apg8zsElGzYz0tYxJwdYwegltlj9gWSeBE-tYH0HuR_wRE3gF1zsdS2pbEDgTgFevTEcrAsEl6nHJofLhE_S02Z8UmQxeQrtBpso17JdvTOwbynb6ZlDCmS8gViiC1j117LdYPTZAKU9zeBe7eaYRI2MU1Eofbuo-AlqRGRbKigkPS9wGcRWwhXuEF96XYSl4PrgXXE" alt="Jordanian spices" />
+    </div>
+    <div class="gallery-img rounded-2xl overflow-hidden h-48 md:h-64">
+      <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlbW0gCgmJneQCao57pPWrhKtff1h6Nje5ksHioUvRH8mDR8kcZwHqmCHRJ6FyMgdHTwXMQ_9ZM5xhBhTvMm9JRUMD4gviml5Obvy5morkxBXSQ93xENp4XoQgKc_RoSKPovbc_G3ReuEl-TwPEIrrRVnsoLSip3nyEWw5rGSkSFySCVuJumL3TXMWwkbaDoXYYPSUU_qVXgTucV0ggDt6zsTvnw6ikNDGKjAAW4pYCA6vIrFfmRxKtEH9XkupaON18_Te4kYDqlc" alt="Mansaf dish" />
+    </div>
+    <div class="gallery-img rounded-2xl overflow-hidden h-48 md:h-64">
+      <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVOVgnnMtCWuPjrkuNyaL-qjB2IyHKU_4m9PHS0GmjxBPseYfyT8yJLOB8npIsaKQWY5ocwgc6hcZ_Y4daEsQLXEohV206aJCgyD83yZe2jmQZP906x9qf9EMj_o1vVFuJT9o7Mjhg-Lfy25ceLLJ79Lm03ZIOsAkkcpG23DQ0EAMnmaBNIx1z28cWqgTAC6EQGs_xCc1XdFd8zox0MvbY2Q3HXVVRKdoO5dCLBLQ5weRmv1pAixSkmwfJmRjc0WXj7Zgn8dVCma8" alt="Hummus mezze" />
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ RESERVATIONS SECTION ═══════════════════ -->
+<section class="py-24 bg-surface-container-low/60 px-6 md:px-10" id="reservations">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-16 space-y-4">
+      <span class="text-xs font-bold tracking-widest uppercase text-secondary">Book Your Table</span>
+      <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary">Reserve Your Experience</h2>
+      <div class="w-24 h-1 bg-gradient-to-r from-secondary to-primary-container mx-auto rounded-full"></div>
+      <p class="text-on-surface-variant text-lg">Join us for an unforgettable Jordanian feast. Reservations recommended.</p>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 border border-outline-variant/20">
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Full Name</label>
+          <input type="text" placeholder="Ahmad Al-Hassan" class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all" />
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Phone Number</label>
+          <input type="tel" placeholder="+962 79 000 0000" class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all" />
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Date</label>
+          <input type="date" class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all" />
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Time</label>
+          <select class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all">
+            <option>12:00 PM</option>
+            <option>1:00 PM</option>
+            <option>2:00 PM</option>
+            <option>6:00 PM</option>
+            <option>7:00 PM</option>
+            <option>8:00 PM</option>
+            <option>9:00 PM</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Number of Guests</label>
+          <select class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5-8 Guests</option>
+            <option>Large Group (9+)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-on-surface mb-2">Occasion</label>
+          <select class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all">
+            <option>Regular Dining</option>
+            <option>Birthday Celebration</option>
+            <option>Anniversary</option>
+            <option>Business Dinner</option>
+            <option>Family Gathering</option>
+          </select>
+        </div>
+        <div class="md:col-span-2">
+          <label class="block text-sm font-bold text-on-surface mb-2">Special Requests</label>
+          <textarea rows="3" placeholder="Dietary requirements, seating preferences, special arrangements..." class="w-full border border-outline-variant rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 bg-surface-container-low font-body text-on-surface transition-all resize-none"></textarea>
+        </div>
+        <div class="md:col-span-2">
+          <button type="submit" class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-4 rounded-xl font-extrabold text-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
+            Confirm Reservation · تأكيد الحجز
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto" id="contact">
+  <div class="text-center mb-16 space-y-4">
+    <span class="text-xs font-bold tracking-widest uppercase text-secondary">Find Us</span>
+    <h2 class="font-headline text-4xl md:text-5xl font-bold text-primary">Visit Mansafna</h2>
+    <div class="w-24 h-1 bg-gradient-to-r from-secondary to-primary-container mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="bg-white rounded-2xl p-8 shadow-sm border border-outline-variant/20 text-center feature-card">
+      <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-primary">
+        <span class="material-symbols-outlined text-2xl">location_on</span>
+      </div>
+      <h3 class="font-headline font-bold text-xl mb-2">Location</h3>
+      <p class="text-on-surface-variant leading-relaxed">12 Rainbow Street<br/>Jabal Amman, 1st Circle<br/>Amman 11118, Jordan</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow-sm border border-outline-variant/20 text-center feature-card">
+      <div class="w-14 h-14 bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-secondary">
+        <span class="material-symbols-outlined text-2xl">schedule</span>
+      </div>
+      <h3 class="font-headline font-bold text-xl mb-2">Hours</h3>
+      <p class="text-on-surface-variant leading-relaxed">
+        Mon–Thu: 12:00 PM – 11:00 PM<br/>
+        Fri–Sat: 12:00 PM – 12:00 AM<br/>
+        Sunday: 12:00 PM – 10:00 PM
+      </p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow-sm border border-outline-variant/20 text-center feature-card">
+      <div class="w-14 h-14 bg-tertiary/10 rounded-2xl flex items-center justify-center mx-auto mb-4 text-tertiary">
+        <span class="material-symbols-outlined text-2xl">call</span>
+      </div>
+      <h3 class="font-headline font-bold text-xl mb-2">Contact</h3>
+      <p class="text-on-surface-variant leading-relaxed">
+        +962 6 465 0000<br/>
+        info@albayader.jo<br/>
+        <span class="text-sm">WhatsApp: +962 79 465 0000</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="bg-stone-900 text-stone-300 py-16 px-6 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-stone-700/50">
+      <!-- Brand -->
+      <div class="md:col-span-1">
+        <div class="font-headline font-black text-2xl text-orange-200 mb-2">Mansafna</div>
+        <div class="font-headline text-xl text-secondary-container mb-4" dir="rtl">منسفنا</div>
+        <p class="text-stone-400 text-sm leading-relaxed">Bringing the rich tapestry of Jordanian hospitality and culinary heritage to the world.</p>
+        <div class="flex gap-3 mt-6">
+          <a href="#" class="w-9 h-9 bg-stone-700 rounded-full flex items-center justify-center hover:bg-secondary transition-all duration-300">
+            <span class="material-symbols-outlined text-lg">photo_camera</span>
+          </a>
+          <a href="#" class="w-9 h-9 bg-stone-700 rounded-full flex items-center justify-center hover:bg-secondary transition-all duration-300">
+            <span class="material-symbols-outlined text-lg">facebook</span>
+          </a>
+          <a href="#" class="w-9 h-9 bg-stone-700 rounded-full flex items-center justify-center hover:bg-secondary transition-all duration-300">
+            <span class="material-symbols-outlined text-lg">language</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div>
+        <h4 class="font-bold text-white mb-4 uppercase tracking-wider text-xs">Navigate</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Home</a></li>
+          <li><a href="menu.html" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Full Menu</a></li>
+          <li><a href="#about" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Our Story</a></li>
+          <li><a href="#reservations" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Reservations</a></li>
+        </ul>
+      </div>
+
+      <!-- Menu highlights -->
+      <div>
+        <h4 class="font-bold text-white mb-4 uppercase tracking-wider text-xs">Must-Try</h4>
+        <ul class="space-y-3">
+          <li><a href="menu.html#mains" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Mansaf المنسف</a></li>
+          <li><a href="menu.html#mains" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Zarb الزرب</a></li>
+          <li><a href="menu.html#mains" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Maqluba المقلوبة</a></li>
+          <li><a href="menu.html#desserts" class="text-stone-400 hover:text-secondary-container transition-colors text-sm">Knafeh كنافة</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-bold text-white mb-4 uppercase tracking-wider text-xs">Contact</h4>
+        <ul class="space-y-3 text-sm text-stone-400">
+          <li class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-base text-secondary-container mt-0.5">location_on</span>
+            12 Rainbow Street, Amman
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-base text-secondary-container mt-0.5">call</span>
+            +962 6 465 0000
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-base text-secondary-container mt-0.5">mail</span>
+            info@albayader.jo
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-stone-500 text-sm">© 1985–2026 Mansafna منسفنا — The Modern Caravanserai. All Rights Reserved.</p>
+      <div class="flex gap-6">
+        <a href="#" class="text-stone-500 hover:text-secondary-container text-sm transition-colors">Privacy Policy</a>
+        <a href="#" class="text-stone-500 hover:text-secondary-container text-sm transition-colors">Terms</a>
+        <a href="#" class="text-stone-500 hover:text-secondary-container text-sm transition-colors">Press Kit</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+
+  // Navbar shadow on scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add('shadow-md');
+    } else {
+      navbar.classList.remove('shadow-md');
+    }
+  });
+</script>
+</body>
+</html>
